@@ -1,5 +1,3 @@
-# Liste des arrêtés
-
 Les arrêtés importés dans l'application sont visible dans le tableau au milieu de la fenêtre.
 
 ![Liste des filtres](assets/app-full.png)
