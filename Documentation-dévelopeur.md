@@ -1,6 +1,6 @@
 # Projet F.U.R.E.T
 
-Vous trouverez ici le fonctionnement des différentes parties de l'application:
+Vous trouverez ici le fonctionnement des différentes parties de l'application :
 
 - [Interface utilisateur](Interface-utilisateur)
 - [Stockage des arrêtés](Stockage-des-arrêtés)
