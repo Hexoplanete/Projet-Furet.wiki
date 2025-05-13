@@ -19,6 +19,7 @@ configCrawler.json : contient la configuration des différents départements imp
                 "Ariege": "09/05/2025",
                 "Gers": "07/05/2025"
             }
+        ...
 ```
 
 resultCrawler.json : contient le résultat du crawling, soit un lien de téléchargement pour chaque pdf, ainsi que la date de publication, la région et le département correspondant. 
@@ -60,3 +61,5 @@ Les sites gouvernementaux sur lesquels les requêtes sont faites ont mis en plac
 On pourrait faire un crawler capable de changer d’IP ou de signature à chaque requête pour éluder les systèmes de protection, mais cela revient à utiliser des tactiques pouvant ressembler trop fortement à celles des acteurs malveillants. Dans un souci d’éthique et pour éviter les bannissements, ce module crawler sera désactivé dans le programme final, et n’est laissé ici qu’en guise de Proof-of-Concept. 
 
 La recherche et le téléchargement des PDF devra donc être fait à la main, puis le fichier devra être chargé dans l’application.
+
+Si d'éventuelles personnes reprennent un jour le projet, ils devront trouver une façon alternative de récupérer les arrêtés pour réintégrer la partie crawler.
