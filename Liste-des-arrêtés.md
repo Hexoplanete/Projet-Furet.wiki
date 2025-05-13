@@ -16,6 +16,6 @@ Il est possible de filtrer les arrêtés avec les filtres au dessus du tableau�
 > Certains filtres ont des valeurs par défaut configurées dans les [paramètres](Paramètres.md)
 
 
-Double cliquez sur une ligne pour accéder au [détails de cet arrêté](Détails%20d'un%20arrêté.md)
+Double cliquez sur une ligne pour accéder au [détails de cet arrêté](Détails-d'un-arrêté.md)
 
-Les boutons sur le haut de l'application permettent d'accéder aux [menu d'import](Import%20de%20recueil.md), aux [paramètres](Paramètres.md) et à la page [`À propos`](À%20propos%20de%20l'Hexoplatète.md).
+Les boutons sur le haut de l'application permettent d'accéder aux [menu d'import](Import-de-recueil.md), aux [paramètres](Paramètres.md) et à la page [`À propos`](À-propos-de-l'Hexoplatète.md).
