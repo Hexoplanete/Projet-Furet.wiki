@@ -1,6 +1,6 @@
 L'ajout d'arrêtés se fait à partir du bouton `Importer un recueil`. 
 
-Ce bouton ouvre un fenêtre dans laquelle il faut saisir le fichier `pdf` de l'arrêté son l'url.
+Ce bouton ouvre un fenêtre dans laquelle il faut saisir des le `pdf`, l'`url`, le `département` et la `date` de l'arrêté pour pouvoir importer le recueil.
 
 ![Import de RAA](assets/app-import.png)
 
