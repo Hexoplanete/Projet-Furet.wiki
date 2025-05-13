@@ -7,5 +7,6 @@ Cliquez sur un des liens suivant pour en savoir plus sur les fonctionnalités de
 - [Liste des arrêtés](Liste-des-arrêtés)
 - [Détail d'un arrêté](Détails-d'un-arrêté)
 - [Import d'un recueil](Import-de-recueil)
+- [Stockage des arrêtés](Stockage)
 - [Paramètres](Paramètres)
 - [À propos de l'Hexoplatète](À-propos-de-l'Hexoplatète.md)
