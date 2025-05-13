@@ -1,15 +1,15 @@
-Les arrêtés importés dans l'application sont visible dans le tableau au milieu de la fenêtre.
+Les arrêtés importés dans l'application sont visibles dans le tableau au milieu de la fenêtre.
 
 ![Liste des filtres](assets/app-full.png)
 
 
 Il est possible de filtrer les arrêtés avec les filtres au dessus du tableau puis en cliquant sur le bouton `Rechercher`:
-- sur une période du dates
+- sur une période de dates
 - par département
 - par campagne
-- par sujet. Il est possible de filtrer sur plusieurs sujet en même temps. Dans ce cas seulement les arrêtés concernés par **l’entièreté** des sujets seront visible
+- par sujets. Il est possible de filtrer sur plusieurs sujets en même temps. Dans ce cas seulement les arrêtés concernés par **l’entièreté** des sujets seront visibles
 - par contenu du titre
-- par status
+- par statut
 
 ![Liste des filtres](assets/app-filters.png)
 
@@ -18,4 +18,4 @@ Il est possible de filtrer les arrêtés avec les filtres au dessus du tableau�
 
 Double cliquez sur une ligne pour accéder au [détails de cet arrêté](Détails-d'un-arrêté)
 
-Les boutons sur le haut de l'application permettent d'accéder aux [menu d'import](Import-de-recueil), aux [paramètres](Paramètres) et à la page [`À propos`](À-propos-de-l'Hexoplatète).
+Les boutons sur le haut de l'application permettent d'accéder au [menu d'import de recueils](Import-de-recueils), aux [paramètres](Paramètres) et à la page [`À propos`](À-propos-de-l'Hexoplatète).
