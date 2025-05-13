@@ -3,7 +3,7 @@ Les arrêtés importés dans l'application sont visibles dans le tableau au mili
 ![Liste des filtres](assets/app-full.png)
 
 
-Il est possible de filtrer les arrêtés avec les filtres au dessus du tableau puis en cliquant sur le bouton `Rechercher`:
+Il est possible de filtrer les arrêtés avec les filtres au-dessus du tableau puis en cliquant sur le bouton `Rechercher`:
 - sur une période de dates
 - par département
 - par campagne
