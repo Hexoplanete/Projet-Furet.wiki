@@ -33,7 +33,7 @@ L'extraction des informations de l'arrêté se base entièrement sur les notes d
 
 `Organisme concerné - XX-XXXX-XX-XX-XXXXX - Titre du document`
 
-Ce format précis est recherché dans la page par une expression RegEx. Ensuite, grâce à des expressions RegEx, les informations suivantes sont extraites de la note de bas de page:
+Ce format précis est recherché dans la page par une expression RegEx. Ensuite, grâce à des expressions RegEx, les informations suivantes sont extraites de la note de bas de page :
 * **Titre du document** : souvent similaire à "Arrêté relatif à ..."
 * **Numéro** : XX-XXXX-XX-XX-XXXXX
 * **Type de document** : premier mot du titre, souvent similaire à "Arrêté", "Décision", "Convention", etc.
@@ -44,7 +44,7 @@ Remarque : l'extraction des informations est réalisée pour chaque page de l'ar
 
 Le titre extrait en brut peut contenir des caractères parasites. Une substitution via RegEx permet d'éliminer les sauts de ligne et les numéros de page.
 
-Selon les RAA, les types de document peuvent varier (arrêté préfectoral, liste, récépissé, etc.), et un même type de document peut être écrit de diverse manières ("arrêté", "arrete", "AP", etc.). Une analyse du type de document normalise celui-ci à un chiffre (par exemple, 1 pour un arrêté préfectoral).
+Selon les RAA, les types de document peuvent varier (arrêté préfectoral, liste, récépissé, etc.), et un même type de document peut être écrit de diverses manières ("arrêté", "arrete", "AP", etc.). Une analyse du type de document normalise celui-ci à un chiffre (par exemple, 1 pour un arrêté préfectoral).
 
 
 
