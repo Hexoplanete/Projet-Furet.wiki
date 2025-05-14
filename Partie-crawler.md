@@ -1,5 +1,13 @@
 Le crawler a pour objectif de se rendre sur les divers sites préfectoraux afin de récupérer les liens vers les PDF des RAA à partir d’une certaine date définie dans le fichier de configuration ci-dessous.
 
+> Les sites gouvernementaux sur lesquels les requêtes sont faites ont mis en place des protections qui semblent basées sur les comportements pour détecter les bots et autres crawlers similaires à celui-ci. Ce crawler simule les requêtes à la façon d’un navigateur web pour éviter la détection, mais sera tout de même bloqué au bout d’un certain nombre de requêtes. 
+> 
+> On pourrait faire un crawler capable de changer d’IP ou de signature à chaque requête pour éluder les systèmes de protection, mais cela revient à utiliser des tactiques pouvant ressembler trop fortement à celles des acteurs malveillants. Dans un souci d’éthique et pour éviter les bannissements, ce module crawler sera désactivé dans le programme final et n’est laissé ici qu’en guise de Proof-of-Concept. 
+> 
+> La recherche et le téléchargement des PDF devra donc être fait à la main, puis le fichier devra être chargé dans l’application.
+> 
+> Si d'éventuelles personnes reprennent un jour le projet, elles devront trouver une façon alternative de récupérer les arrêtés pour réintégrer la partie crawler.
+
 ## Structure du dossier crawler
 
 `configCrawler.json` : contient la configuration des différents départements implémentés, plus précisément la date de récupération la plus récente.
@@ -49,14 +57,3 @@ Le module de traitement accèdera ensuite à chacun des liens pour télécharger
 
 * `findPages(...)`, qui à partir de l’URL de base va chercher toutes les pages contenant des liens de téléchargement intéressants. Une optimisation sur l’année et/ou le mois est effectuée à cette étape si possible (par exemple, si le lien actuel le plus récent date de 2025, ce n’est pas la peine de garder les pages plus anciennes).
 * `extractLinks(...)`, qui à partir des pages récupérées précédemment extrait les liens vers les PDF. À cette étape, on ne garde que les liens dont la date de publication est supérieure à la date de téléchargement la plus récente.
-
-
-## IMPORTANT
-
-> Les sites gouvernementaux sur lesquels les requêtes sont faites ont mis en place des protections qui semblent basées sur les comportements pour détecter les bots et autres crawlers similaires à celui-ci. Ce crawler simule les requêtes à la façon d’un navigateur web pour éviter la détection, mais sera tout de même bloqué au bout d’un certain nombre de requêtes. 
-> 
-> On pourrait faire un crawler capable de changer d’IP ou de signature à chaque requête pour éluder les systèmes de protection, mais cela revient à utiliser des tactiques pouvant ressembler trop fortement à celles des acteurs malveillants. Dans un souci d’éthique et pour éviter les bannissements, ce module crawler sera désactivé dans le programme final et n’est laissé ici qu’en guise de Proof-of-Concept. 
-> 
-> La recherche et le téléchargement des PDF devra donc être fait à la main, puis le fichier devra être chargé dans l’application.
-> 
-> Si d'éventuelles personnes reprennent un jour le projet, elles devront trouver une façon alternative de récupérer les arrêtés pour réintégrer la partie crawler.

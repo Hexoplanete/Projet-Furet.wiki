@@ -1,5 +1,3 @@
-# Projet F.U.R.E.T
-
 Bienvenue sur le wiki dévolteur de l'application Fouille Universelle de Recueils pour Entreposage et Traitement.
 
 ## Installation
