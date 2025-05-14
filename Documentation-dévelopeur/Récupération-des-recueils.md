@@ -4,7 +4,7 @@ Le crawler a pour objectif de se rendre sur les divers sites préfectoraux afin 
 
 ## Structure du dossier crawler : 
 
-configCrawler.json : contient la configuration des différents départements implémentés, plus précisément la date de récupération la plus récente.
+**configCrawler.json** : contient la configuration des différents départements implémentés, plus précisément la date de récupération la plus récente.
 ```json
 {
     "regions": {
@@ -22,8 +22,8 @@ configCrawler.json : contient la configuration des différents départements imp
         ...
 ```
 
-resultCrawler.json : contient le résultat du crawling, soit un lien de téléchargement pour chaque PDF, ainsi que la date de publication, la région et le département correspondant. 
-```
+**resultCrawler.json** : contient le résultat du crawling, soit un lien de téléchargement pour chaque PDF, ainsi que la date de publication, la région et le département correspondant. 
+```json
 {
     "links": [
         {            "link": "https://www.sarthe.gouv.fr/contenu/telechargement/24518/153473/file/recueil-12-05-2025-recueil-des-actes-administratifs.pdf",
