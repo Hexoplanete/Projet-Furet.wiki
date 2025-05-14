@@ -9,5 +9,5 @@ Cliquez sur un des liens suivants pour en savoir plus sur les fonctionnalités d
 - [Import de recueils](Import-de-recueils)
 - [Stockage des arrêtés](Stockage)
 - [Paramètres](Paramètres)
-- [La documentation développeur](Documentation-dévelopeur)
+- [La documentation développeur](Home-dévelopeur)
 - [À propos de l'Hexoplanète](À-propos-de-l'Hexoplanète)
