@@ -7,7 +7,7 @@ Il est possible de filtrer les arrêtés avec les filtres au-dessus du tableau�
 - sur une période de dates
 - par département
 - par campagne
-- par sujets. Il est possible de filtrer sur plusieurs sujets en même temps. Dans ce cas seulement les arrêtés concernés par **l’entièreté** des sujets seront visibles
+- par sujets. Il est possible de filtrer sur plusieurs sujets en même temps. Dans ce cas seulement les arrêtés concernés par **l’entièreté** des sujets seront visibles. De plus un boutou **X** situé à côté permet de retirer tous les sujets sélectionnés.
 - par contenu du titre
 - par statut
 
