@@ -25,14 +25,16 @@ decrees.py:
 
 topics.py :
 
+* saveTopicsToFile(): cette fonction réécrit le fichier csv des mots clés. Il y enregistre la liste de tous les arrêtés stockée dans l'application en tant que variable globale.
+
 * addTopic(Topic): permet d'ajouter un sujet (topic) à la liste de mots clés. Met à jour la liste des sujets utilisés par l'application et enregistre les modifications dans la base de données. 
 
 * updateTopic(id, Topic): parcourt la liste des sujets de l'application pour retrouver le sujet passé en paramètre. Le sujet de la liste correspondant est mis à jour. Enfin, les modifications sont enregistrées dans la base de données.
 
 campaign.py:
 
-* addCampaign(Campaign): permet d'ajouter une campagne à la liste de mots clés. Met à jour le fichier csv (base de données) et la liste des campagnes utilisées par l'application. 
+* addCampaign(Campaign): permet d'ajouter une campagne à la liste utilisée par l'application. Met à jour le fichier csv associé (base de données). 
 
-* addTopicToCampaign(Topic, Campaign): les mots clés sont associés à une ou plusieurs campagnes. Il faut pouvoir mettre à jour la liste des sujets associés à une campagne (notamment lorsqu'un nouveau sujet est ajouté). Cette fonction remplit cette tâche. Elle lit le fichier csv des campagnes, recherche la campagne passée en paramètre, et met à jour le fichier.
+* updateCampaign(id, Campaign): parcourt la liste des campagnes de l'application pour retrouver celle passée en paramètre. La campagne de la liste correspondante est mise à jour. Enfin, les modifications sont enregistrées dans la base de données.
 
 * getCampaignFromTopic(Topic): pour trouver les campagnes associées à un mot clé en particulier. La fonction parcourt le fichier csv des campagnes et cherche celles qui matchent avec le topic spécifié.
