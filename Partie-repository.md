@@ -7,11 +7,12 @@ Il y a également un fichier _lastId.csv_ qui référence le prochain id à attr
 
 Implémentation de plusieurs fonctions dans les fichiers enfants de  _repository_
 
-__ init __ :
+__ init __.py :
 * setup() : cette fonction est appelée au démarrage de l'application. Elle va charger toutes les informations stockées dans les csv (ou les créer s'ils n'existent pas) dans des variables globales de l'application.
 
 
-decrees.py
+decrees.py:
+
 * saveDecreesToFile(fileName) : cette fonction réécrit le fichier csv des arrêtés, donné en paramètre. Il y enregistre la liste de tous les arrêtés stockée dans l'application en tant que variable globale.
 
 * addDecree(Decree): permet d'ajouter un nouvel arrêté dans l'application. La fonction attribue automatiquement un id grâce à updateIdFile et retrouve automatiquement le fichier adéquat pour le sauvegarder. Les modifications sont enregistrées dans la base de données.
@@ -28,7 +29,7 @@ topics.py :
 
 * updateTopic(id, Topic): parcourt la liste des sujets de l'application pour retrouver le sujet passé en paramètre. Le sujet de la liste correspondant est mis à jour. Enfin, les modifications sont enregistrées dans la base de données.
 
-campaign.py
+campaign.py:
 
 * addCampaign(Campaign): permet d'ajouter une campagne à la liste de mots clés. Met à jour le fichier csv (base de données) et la liste des campagnes utilisées par l'application. 
 
