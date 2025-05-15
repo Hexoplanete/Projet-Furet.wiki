@@ -5,7 +5,7 @@ Il y a également un fichier _lastId.csv_ qui référence le prochain id à attr
 
 * _prefectures_ contient toutes les données des arrêtés. Il est organisé en sous-dossiers (un par département). Dans chacun de ces dossiers, on stocke les arrêtés regroupés par mois. Par exemple, le fichier 69_2025_02_RAA.csv contient tous les arrêtés publiés en février 2025 sur la préfecture du Rhône.
 
-Implémentation de plusieurs fonctions dans le fichier _repository/csvdata_
+Implémentation de plusieurs fonctions dans les fichiers enfants de  _repository_
 
 * setup() : cette fonction est appelée au démarrage de l'application. Elle va charger toutes les informations stockées dans les csv (ou les créer s'ils n'existent pas) dans des variables globales de l'application.
 
