@@ -7,17 +7,28 @@ Il y a également un fichier _lastId.csv_ qui référence le prochain id à attr
 
 Implémentation de plusieurs fonctions dans les fichiers enfants de  _repository_
 
+__ init __ :
 * setup() : cette fonction est appelée au démarrage de l'application. Elle va charger toutes les informations stockées dans les csv (ou les créer s'ils n'existent pas) dans des variables globales de l'application.
 
-* addArreteToFile(Decree): permet d'ajouter un nouvel arrêté dans un fichier. La fonction retrouve automatiquement le fichier adéquat pour insérer la nouvelle ligne. Et attribue automatiquement un id grâce à updateIdFile.
 
-* updateDecree(id, Decree): ouvre le bon fichier csv et remplace la ligne de l'arrêté en question par la nouvelle valeur. Actualise aussi la liste de tous les arrêtés utilisés par l'application. 
+decrees.py
+* saveDecreesToFile(fileName) : cette fonction réécrit le fichier csv des arrêtés, donné en paramètre. Il y enregistre la liste de tous les arrêtés stockée dans l'application en tant que variable globale.
+
+* addDecree(Decree): permet d'ajouter un nouvel arrêté dans l'application. La fonction attribue automatiquement un id grâce à updateIdFile et retrouve automatiquement le fichier adéquat pour le sauvegarder. Les modifications sont enregistrées dans la base de données.
+
+* updateDecree(id, Decree): Actualise aussi la liste de tous les arrêtés utilisés par l'application, puis appelle la fonction saveDecreeToFile pour persister les modifications.
 
 * updateIdFile(attribut) : récupère la prochaine valeur d'id à attribuer pour l'objet de type attribut (c'est-à-dire un Decree, un Topic ou une Campaign), renvoie cette valeur et met à jour le fichier lastId.csv en incrémentant la valeur.
 
 * getFileName(Decree): à partir d'un arrêté, permet de construire le chemin du fichier dans lequel il est stocké.
 
-* addTopic(Topic): permet d'ajouter un sujet (topic) à la liste de mots clés. Met à jour le fichier csv (base de données) et la liste des sujets utilisés par l'application. 
+topics.py :
+
+* addTopic(Topic): permet d'ajouter un sujet (topic) à la liste de mots clés. Met à jour la liste des sujets utilisés par l'application et enregistre les modifications dans la base de données. 
+
+* updateTopic(id, Topic): parcourt la liste des sujets de l'application pour retrouver le sujet passé en paramètre. Le sujet de la liste correspondant est mis à jour. Enfin, les modifications sont enregistrées dans la base de données.
+
+campaign.py
 
 * addCampaign(Campaign): permet d'ajouter une campagne à la liste de mots clés. Met à jour le fichier csv (base de données) et la liste des campagnes utilisées par l'application. 
 
