@@ -18,6 +18,14 @@ L'application `FURET` nécessite l'installation des logiciels tiers [Magisk](htt
 
 </details>
 
+<details>
+  <summary>Linux</summary>
+
+#### Sous Debian :
+`apt install imagemagick ghostscript tesseract-ocr`
+
+</details>
+
 
 ## Utilisation de l'application
 
