@@ -8,7 +8,7 @@ Bienvenue sur le wiki dévolteur de l'application Fouille Universelle de Recueil
 <details open>
   <summary>Windows</summary>
 
-Clonez le projet et créez un environnement virtuel et installez le `pyproject.toml` dedans :
+Clonez le projet, créez un environnement virtuel et installez le [`pyproject.toml`](https://github.com/Hexoplanete/Projet-Furet/tree/main/pyproject.toml) dedans :
 
 ```bash
 git clone https://github.com/Hexoplanete/Projet-Furet.git
@@ -24,7 +24,7 @@ uv sync
 <details>
   <summary>Linux</summary>
 
-Clonez le projet et créez un environnement virtuel et installez le `pyproject.toml` dedans :
+Clonez le projet, créez un environnement virtuel et installez le [`pyproject.toml`](https://github.com/Hexoplanete/Projet-Furet/tree/main/pyproject.toml) dedans :
 
 ```bash
 git clone https://github.com/Hexoplanete/Projet-Furet.git
@@ -45,7 +45,8 @@ Exécutez la commande suivante :
 
 ```bash
 python -m furet
-Fonctionnement-app```
+```
+> La commande `furet` est aussi disponible mais ne semble marcher que sous `Linux`.
 </details>
 
 <details>
@@ -57,12 +58,11 @@ Exécutez l'un des deux commandes suivantes :
 furet
 python -m furet
 ```
-
 </details>
 
 ## Structure du code
 
-Le code source du projet se trouve dans le dossier `src/furet` le point d'entré dans le fichier `__main__.py`
+Le code source du projet se trouve dans le dossier [`src/furet`](https://github.com/Hexoplanete/Projet-Furet/tree/main/src/furet) le point d'entré dans le fichier [`__main__.py`](https://github.com/Hexoplanete/Projet-Furet/tree/main/src/furet/__main__.py)
 
 Vous trouverez dans les pages suivants le fonctionnement des différentes parties de l'application, chacune dans son dossier ou fichier dédié :
 
