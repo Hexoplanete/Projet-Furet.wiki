@@ -1,6 +1,6 @@
 > Bienvenue sur le wiki de l'application **Fouille Universelle de Recueils pour Entreposage et Traitement**, ou simplement **FURET**.
 
-Utilisez la barre latérale pour naviguer dans la documentation ou cliquez un des liens ci-dessous :
+Utilisez la barre latérale pour naviguer dans la documentation ou cliquez sur un des liens ci-dessous :
 
 - [Installation de FURET](Installation-de-FURET)
 - [Utilisation de FURET](Utilisation-de-FURET)
