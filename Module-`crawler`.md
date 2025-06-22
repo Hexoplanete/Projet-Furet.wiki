@@ -1,3 +1,5 @@
+> Correspond au dossier [`src/furet/crawler`](https://github.com/Hexoplanete/Projet-Furet/tree/main/src/furet/crawler)
+
 Le crawler a pour objectif de se rendre sur les divers sites préfectoraux afin de récupérer les liens vers les PDF des RAA à partir d’une certaine date définie dans le fichier de configuration ci-dessous.
 
 > Les sites gouvernementaux sur lesquels les requêtes sont faites ont mis en place des protections qui semblent basées sur les comportements pour détecter les bots et autres crawlers similaires à celui-ci. Ce crawler simule les requêtes à la façon d’un navigateur web pour éviter la détection, mais sera tout de même bloqué au bout d’un certain nombre de requêtes. 

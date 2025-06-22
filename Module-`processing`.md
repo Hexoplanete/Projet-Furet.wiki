@@ -1,3 +1,5 @@
+> Correspond au dossier [`src/furet/processing`](https://github.com/Hexoplanete/Projet-Furet/tree/main/src/furet/processing)
+
 | N° Département | Liens RAA                                                                                                                                                                                        | Le RAA a-t-il un format traitable ? |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------- |
 | 1              | [Ain](https://www.ain.gouv.fr/Publications/Recueil-des-actes-administratifs-RAA/Recueil-des-actes-administratifs-2025/01-JANVIER)                                                                | OUI                                 |
