@@ -19,6 +19,15 @@ Exécutez la commande suivante dans `Git Bash` et répondez aux questions du scr
 bash -c "$(curl https://raw.githubusercontent.com/Hexoplanete/Projet-Furet/refs/heads/main/scripts/install.bash)"
 ```
 
+|     | Question                                | Valeur par défaut (entrée vide) | Valeur attendue           | Commentaire                                       |
+| --- | --------------------------------------- | ------------------------------- | ------------------------- | ------------------------------------------------- |
+| 1   | Chemin d'accès de `git`                 | `git`                           | `chemin/vers/git.exe`     | Recherche un exécutable dans le `PATH` par défaut |
+| 2   | Chemin d’accès de `python` >=3.9 < 3.13 | `python`                        | `chemin/vers/python.exe`  | Recherche un exécutable dans le `PATH` par défaut |
+| 3   | Dossier d'installation                  | `%LocalAppData%/Programs/Furet` | `chemin/vers/un/dossier/` |                                                   |
+| 4   | Ajouter une entrée sur le bureau        | `y`                             | `y` ou `n`                |                                                   |
+
+Une confirmation de ces paramètres sera demandée avant de procéder à l’installation.
+
 ## Lancement
 
 - Depuis le menu démarrer en recherchant `Furet`.
@@ -49,6 +58,16 @@ Exécutez la commande suivante et répondez aux questions du script :
 ```bash
 bash -c "$(curl https://raw.githubusercontent.com/Hexoplanete/Projet-Furet/refs/heads/main/scripts/install.bash)"
 ```
+
+|     | Question                                | Valeur par défaut (entrée vide) | Valeur attendue           | Commentaire                                       |
+| --- | --------------------------------------- | ------------------------------- | ------------------------- | ------------------------------------------------- |
+| 1   | Chemin d'accès de `git`                 | `git`                           | `chemin/vers/git`         | Recherche un exécutable dans le `PATH` par défaut |
+| 2   | Chemin d’accès de `python` >=3.9 < 3.13 | `python`                        | `chemin/vers/python`      | Recherche un exécutable dans le `PATH` par défaut |
+| 3   | Dossier d'installation                  | `$HOME/.local/share/opt/furet`  | `chemin/vers/un/dossier/` |                                                   |
+| 4   | Ajouter une entrée sur le bureau        | `y`                             | `y` ou `n`                |                                                   |
+
+Une confirmation de ces paramètres sera demandée avant de procéder à l’installation.
+
 
 ## Lancement
 
