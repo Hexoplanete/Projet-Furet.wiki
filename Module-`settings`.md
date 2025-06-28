@@ -1,12 +1,18 @@
-> Correspond au fichier [`src/furet/settings.py`](https://github.com/Hexoplanete/Projet-Furet/tree/main/src/furet/settings.py)
+> Correspond au module [`src/furet/settings`](https://github.com/Hexoplanete/Projet-Furet/tree/main/src/furet/settings.py)
 
+Ce module comporte deux fichiers :
+- [`__init__.py`](#__init__py) qui permet se set/get des paramètres
+- [`configs.py`]() qui liste l'ensemble des paramètres de l'application
+
+
+## `__init__.py`
 
 Ce fichier permet aux autres modules de stocker de manière durable des paramètres de configuration.
 
 Ils sont sauvegardés dans `%APPDATA%\Hexoplanete/FURET.ini` sous Windows ou `~/.config/Hexoplanete/FURET.ini` sous Linux.
 
 Tout paramètre doit être déclaré avant d’être utilisé.
-- Pour un paramètre connu au préalable, en l'ajoutant dans la [configuration du module](configs) puis appellant [`settings.setDefaultConfig(config)`](#ajout-dune-configuration-setdefaultconfigconfig-typet) à l'initialisation.
+- Pour un paramètre connu au préalable, en l'ajoutant dans la [configuration du module](Module-`settings`) puis appellant [`settings.setDefaultConfig(config)`](#ajout-dune-configuration-setdefaultconfigconfig-typet) à l'initialisation.
 - Pour un paramètre dynamique (la position des fenêtres), en appelant [`settings.setDefaultValue(key, defaultValue [, type])`](#ajout-dun-paramètre-setdefaultvaluekey-defaultvalue--type)
 
 > Il est possible de récupérer les valeurs d'une configuration individuellement avec [`value(key)`](#récupération-dun-paramètre-valuekey)
@@ -36,3 +42,12 @@ Permet de récupérer la valeur de `key`.
 
 ## Modification d'un paramètre (`settings.setValue(key, value)`)
 Permet de changer la valeur de `key` à `value`.
+
+
+## `configs.py`
+
+Ce fichier contient l'intégralité des configurations de l'application.
+
+Chaque module à sa propre config qu'il enregistre au lancement avec [`settings.setDefaultConfig()`](#ajout-dune-configuration-setdefaultconfigconfig).
+
+Dans le cas ou les champs sont créés dynamiquement, des commentaires indiquent leur nom et leur type de contenu

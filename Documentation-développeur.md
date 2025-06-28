@@ -11,7 +11,6 @@ Le code source du projet se trouve dans le dossier [`src/furet`](https://github.
 
 Vous trouverez dans les pages suivants le fonctionnement des différentes parties de l'application, chacune dans son dossier ou fichier dédié :
 - [Module `app`](Module-`app`)
-- [Module `configs`](Module-`configs`)
 - [Module `crawler`](Module-`crawler`)
 - [Module `migration`](Module-`migration`)
 - [Module `models`](Module-`models`)

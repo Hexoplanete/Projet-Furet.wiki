@@ -27,7 +27,7 @@ Vient ensuite une série de questions pour être sur d'utiliser les bons outils 
 | Usage                                   | Défaut Linux                                    | Défaut Windows                                                   | Variable shell              |
 | --------------------------------------- | ----------------------------------------------- | ---------------------------------------------------------------- | --------------------------- |
 | Chemin d'accès de `git`                 | `git`                                           | `git`                                                            | `$git`                      |
-| Chemin d’accès de `python` >=3.9 < 3.13 | `python3`                                       | `python`                                                         | `$python`                   |
+| Chemin d’accès de `python` >=3.11 < 3.13 | `python3`                                       | `python`                                                         | `$python`                   |
 | Dossier d'installation                  | `$HOME/.local/opt/furet`                        | `$LOCALAPPDATA/Programs/Furet`                                   | `$path`                     |
 | Ajouter entrée sur le bureau (`Yn`)     | `$HOME/.local/share/applications/furet.desktop` | `$APPDATA/Microsoft/Windows/Start Menu/Programs/Furet/Furet.lnk` | `$addEntry` et `$entryPath` |
 

@@ -8,8 +8,9 @@ L'interface utilise `Qt 6` via `PySide6` pour l'afficher.
 ## Structure du dossier app
 - [`widgets`](#structure-du-dossier-widgets): contient les widgets utilisés par l'application
   - [`imports`](#dossier-imports): contient des widgets permettant [l'import de recueils](Import-de-recueils)
-  - [`models`](#dossier-models  ): contient des widgets permettant d'éditer des classes [modèles](models)
-  - [`settings`](#dossier-settings): contient des widgets permettant d'éditer des classes [configurations](configs)
+  - [`launcher`](#dossier-launcher): contient des widgets utilisé lors du lancement de l'application
+  - [`models`](#dossier-models  ): contient des widgets permettant d'éditer des classes [modèles](Module-`models`)
+  - [`settings`](#dossier-settings): contient des widgets permettant d'éditer des classes [configurations](Module-`settings`)
   - [`*.py`](#py): contient un widget générique (non spécifique à l'application)
 - [`windows`](#structure-du-dossier-windows): contient les fenêtres de l'application
 - `__init__.py`: contient le `main` de l'application pour ouvrir l'interface utilisateur
@@ -38,6 +39,9 @@ Dans le dossier app se situent 2 autres dossiers permettant la création de widg
 - `finishedImportsWidget.py`: Widget contenant une liste de fichiers à importer
 - `inProgressImportsWidget.py`: Widget contenant une liste d'imports en cour
 - `pendingImportsWidget.py`: Widget contenant une liste d'import terminées
+
+### Dossier `launcher`
+- `updaterWidget.py`: Widget permettant de mettre à jour l'application
 
 ### Dossier `models`
 - `aspasInfoEdit.py`: Widget permettant d'afficher et de modifier les données spécifiques à l'ASPAS

@@ -3,7 +3,7 @@
 
 ## Prérequis
 - git: https://github.com/git-for-windows/git/releases/download/v2.50.0.windows.1/Git-2.50.0-64-bit.exe
-- Python >=3.9 <3.13: https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+- Python >=3.11 <3.13: https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
  
 ### Prérequis pour le traitement de pdf
 > Ces logiciels suivants sont nécessaires **uniquement** si vous souhaitez [importer des recueils](Import-de-recueils) dans l'application.
@@ -19,12 +19,12 @@ Exécutez la commande suivante dans `Git Bash` et répondez aux questions du scr
 bash -c "$(curl https://raw.githubusercontent.com/Hexoplanete/Projet-Furet/refs/heads/main/scripts/install.bash)"
 ```
 
-|     | Question                                | Valeur par défaut (entrée vide) | Valeur attendue           | Commentaire                                       |
-| --- | --------------------------------------- | ------------------------------- | ------------------------- | ------------------------------------------------- |
-| 1   | Chemin d'accès de `git`                 | `git`                           | `chemin/vers/git.exe`     | Recherche un exécutable dans le `PATH` par défaut |
-| 2   | Chemin d’accès de `python` >=3.9 < 3.13 | `python`                        | `chemin/vers/python.exe`  | Recherche un exécutable dans le `PATH` par défaut |
-| 3   | Dossier d'installation                  | `%LocalAppData%/Programs/Furet` | `chemin/vers/un/dossier/` |                                                   |
-| 4   | Ajouter une entrée sur le bureau        | `y`                             | `y` ou `n`                |                                                   |
+|     | Question                                 | Valeur par défaut (entrée vide) | Valeur attendue           | Commentaire                                       |
+| --- | ---------------------------------------- | ------------------------------- | ------------------------- | ------------------------------------------------- |
+| 1   | Chemin d'accès de `git`                  | `git`                           | `chemin/vers/git.exe`     | Recherche un exécutable dans le `PATH` par défaut |
+| 2   | Chemin d’accès de `python` >=3.11 < 3.13 | `python`                        | `chemin/vers/python.exe`  | Recherche un exécutable dans le `PATH` par défaut |
+| 3   | Dossier d'installation                   | `%LocalAppData%/Programs/Furet` | `chemin/vers/un/dossier/` |                                                   |
+| 4   | Ajouter une entrée sur le bureau         | `y`                             | `y` ou `n`                |                                                   |
 
 Une confirmation de ces paramètres sera demandée avant de procéder à l’installation.
 
@@ -59,12 +59,12 @@ Exécutez la commande suivante et répondez aux questions du script :
 bash -c "$(curl https://raw.githubusercontent.com/Hexoplanete/Projet-Furet/refs/heads/main/scripts/install.bash)"
 ```
 
-|     | Question                                | Valeur par défaut (entrée vide) | Valeur attendue           | Commentaire                                       |
-| --- | --------------------------------------- | ------------------------------- | ------------------------- | ------------------------------------------------- |
-| 1   | Chemin d'accès de `git`                 | `git`                           | `chemin/vers/git`         | Recherche un exécutable dans le `PATH` par défaut |
-| 2   | Chemin d’accès de `python` >=3.9 < 3.13 | `python`                        | `chemin/vers/python`      | Recherche un exécutable dans le `PATH` par défaut |
-| 3   | Dossier d'installation                  | `$HOME/.local/share/opt/furet`  | `chemin/vers/un/dossier/` |                                                   |
-| 4   | Ajouter une entrée sur le bureau        | `y`                             | `y` ou `n`                |                                                   |
+|     | Question                                 | Valeur par défaut (entrée vide) | Valeur attendue           | Commentaire                                       |
+| --- | ---------------------------------------- | ------------------------------- | ------------------------- | ------------------------------------------------- |
+| 1   | Chemin d'accès de `git`                  | `git`                           | `chemin/vers/git`         | Recherche un exécutable dans le `PATH` par défaut |
+| 2   | Chemin d’accès de `python` >=3.11 < 3.13 | `python`                        | `chemin/vers/python`      | Recherche un exécutable dans le `PATH` par défaut |
+| 3   | Dossier d'installation                   | `$HOME/.local/share/opt/furet`  | `chemin/vers/un/dossier/` |                                                   |
+| 4   | Ajouter une entrée sur le bureau         | `y`                             | `y` ou `n`                |                                                   |
 
 Une confirmation de ces paramètres sera demandée avant de procéder à l’installation.
 
@@ -85,7 +85,7 @@ Une confirmation de ces paramètres sera demandée avant de procéder à l’ins
 
 ## Prérequis
 - git: https://github.com/git-for-windows/git/releases/download/v2.50.0.windows.1/Git-2.50.0-64-bit.exe
-- Python >=3.9 <3.13: https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+- Python >=3.11 <3.13: https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
  
 ### Prérequis pour le traitement de pdf
 - Magick : https://imagemagick.org/archive/binaries/ImageMagick-7.1.1-47-Q16-HDRI-x64-dll.exe

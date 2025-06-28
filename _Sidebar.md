@@ -12,7 +12,6 @@
 - [Outils-de-développement](Outils-de-développement)
 - [Scripts-d'installation](Scripts-d'installation)
 - [Module `app`](Module-`app`)
-- [Module `configs`](Module-`configs`)
 - [Module `crawler`](Module-`crawler`)
 - [Module `migration`](Module-`migration`)
 - [Module `models`](Module-`models`)
