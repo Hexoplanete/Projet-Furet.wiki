@@ -13,10 +13,9 @@
 - Tesseract : https://github.com/tesseract-ocr/tesseract/releases/download/5.5.0/tesseract-ocr-w64-setup-5.5.0.20241111.exe
 
 ## Installation
-
 Exécutez la commande suivante dans `Git Bash` et répondez aux questions du script.
 ```bash
-bash -c "$(curl https://raw.githubusercontent.com/Hexoplanete/Projet-Furet/refs/heads/main/scripts/install.bash)"
+sh -c "$(curl https://raw.githubusercontent.com/Hexoplanete/Projet-Furet/refs/heads/main/scripts/install.sh)"
 ```
 
 |     | Question                                 | Valeur par défaut (entrée vide) | Valeur attendue           | Commentaire                                       |
@@ -29,7 +28,6 @@ bash -c "$(curl https://raw.githubusercontent.com/Hexoplanete/Projet-Furet/refs/
 Une confirmation de ces paramètres sera demandée avant de procéder à l’installation.
 
 ## Lancement
-
 - Depuis le menu démarrer en recherchant `Furet`.
 - Depuis un terminal en exécutant `%LocalAppData%/Programs/Furet/bin/furet.bat`.
 
@@ -39,6 +37,7 @@ Une confirmation de ces paramètres sera demandée avant de procéder à l’ins
   <summary>Linux</summary>
 
 ## Prérequis
+`git` et `python3.12` sont requis. Vous pouvez les installer de la manière suivante sous Debian :
 ```bash
 apt install git python3.12
 ```
@@ -48,21 +47,21 @@ apt install git python3.12
 ### Prérequis pour le traitement de pdf
 > Ces logiciels suivants sont nécessaires **uniquement** si vous souhaitez [importer des recueils](Import-de-recueils) dans l'application.
 
+`imagemagick` et `ghostscript` et `tesseract` (language français) sont requis. Vous pouvez les installer de la manière suivante sous Debian :
 ```bash
 apt install imagemagick ghostscript tesseract-ocr-fra
 ```
 
 ## Installation
-
-Exécutez la commande suivante et répondez aux questions du script :
+Exécutez la commande suivante dans un terminal et répondez aux questions du script :
 ```bash
-bash -c "$(curl https://raw.githubusercontent.com/Hexoplanete/Projet-Furet/refs/heads/main/scripts/install.bash)"
+sh -c "$(curl https://raw.githubusercontent.com/Hexoplanete/Projet-Furet/refs/heads/main/scripts/install.sh)"
 ```
 
 |     | Question                                 | Valeur par défaut (entrée vide) | Valeur attendue           | Commentaire                                       |
 | --- | ---------------------------------------- | ------------------------------- | ------------------------- | ------------------------------------------------- |
 | 1   | Chemin d'accès de `git`                  | `git`                           | `chemin/vers/git`         | Recherche un exécutable dans le `PATH` par défaut |
-| 2   | Chemin d’accès de `python` >=3.11 < 3.13 | `python`                        | `chemin/vers/python`      | Recherche un exécutable dans le `PATH` par défaut |
+| 2   | Chemin d’accès de `python` >=3.11 < 3.13 | `python3`                       | `chemin/vers/python`      | Recherche un exécutable dans le `PATH` par défaut |
 | 3   | Dossier d'installation                   | `$HOME/.local/share/opt/furet`  | `chemin/vers/un/dossier/` |                                                   |
 | 4   | Ajouter une entrée sur le bureau         | `y`                             | `y` ou `n`                |                                                   |
 
@@ -70,8 +69,43 @@ Une confirmation de ces paramètres sera demandée avant de procéder à l’ins
 
 
 ## Lancement
-
 - Depuis un lanceur d'application en recherchant `Furet`.
+- Depuis un terminal en exécutant `~/.local/opt/furet/bin/furet`.
+
+</details>
+
+<details>
+  <summary>MacOS</summary>
+
+## Prérequis
+`git` et `python 3.12` sont requis. Vous pouvez les installer de la manière suivante avec [homebrew](https://brew.sh/):
+```bash
+brew install git python@3.12
+```
+
+### Prérequis pour le traitement de pdf
+> Ces logiciels suivants sont nécessaires **uniquement** si vous souhaitez [importer des recueils](Import-de-recueils) dans l'application.
+
+`imagemagick` et `ghostscript` et `tesseract` (language français) sont requis. Vous pouvez les installer de la manière avec [homebrew](https://brew.sh/):
+```bash
+brew install imagemagick ghostscript tesseract tesseract-lang
+```
+
+## Installation
+Exécutez la commande suivante dans `Terminal` et répondez aux questions du script :
+```bash
+sh -c "$(curl https://raw.githubusercontent.com/Hexoplanete/Projet-Furet/refs/heads/main/scripts/install.sh)"
+```
+
+|     | Question                                 | Valeur par défaut (entrée vide) | Valeur attendue           | Commentaire                                       |
+| --- | ---------------------------------------- | ------------------------------- | ------------------------- | ------------------------------------------------- |
+| 1   | Chemin d'accès de `git`                  | `git`                           | `chemin/vers/git`         | Recherche un exécutable dans le `PATH` par défaut |
+| 2   | Chemin d’accès de `python` >=3.11 < 3.13 | `python3`                       | `chemin/vers/python`      | Recherche un exécutable dans le `PATH` par défaut |
+| 3   | Dossier d'installation                   | `$HOME/.local/share/opt/furet`  | `chemin/vers/un/dossier/` |                                                   |
+
+Une confirmation de ces paramètres sera demandée avant de procéder à l’installation.
+
+## Lancement
 - Depuis un terminal en exécutant `~/.local/opt/furet/bin/furet`.
 
 </details>
@@ -93,16 +127,14 @@ Une confirmation de ces paramètres sera demandée avant de procéder à l’ins
 - Tesseract : https://github.com/tesseract-ocr/tesseract/releases/download/5.5.0/tesseract-ocr-w64-setup-5.5.0.20241111.exe
 
 ## Installation
-
-Clonez le projet et exécutez `scripts/setup.bash` depuis `Git Bash` :
+Clonez le projet et exécutez `scripts/setup.sh` depuis `Git Bash` :
 ```bash
 git clone https://github.com/Hexoplanete/Projet-Furet.git
 cd Projet-Furet
-scripts/setup.bash
+./scripts/setup.sh
 ```
 
 ## Lancement
-
 Exécutez la commande suivante depuis l'environnement virtuel python : 
 ```bash
 python -m furet
@@ -115,31 +147,65 @@ python -m furet
   <summary>Linux</summary>
 
 ## Prérequis
+`git` et `python 3.12` sont requis. Vous pouvez les installer de la manière suivante sous Debian :
 ```bash
 apt install git python3.12
 ```
 
-> Si votre distribution ne propose pas de version de python compatible, installez python 3.12 avec [pyenv](https://github.com/pyenv/pyenv) et spécifiez le chemin d'accès lors de l’exécution de `setup.bash`:
+> Si votre distribution ne propose pas de version de python compatible, installez python 3.12 avec [pyenv](https://github.com/pyenv/pyenv) et spécifiez le chemin d'accès lors de l’exécution de `setup.sh`:
 > ```bash
-> scripts/setup.bash path/to/python
+> ./scripts/setup.sh path/to/python
 > ```
 
 ### Prérequis pour le traitement de pdf
+`imagemagick` et `ghostscript` et `tesseract` (language français) sont requis. Vous pouvez les installer de la manière suivante sous Debian :
 ```bash
 apt install imagemagick ghostscript tesseract-ocr-fra
 ```
 
 ## Installation
-
-Clonez le projet et exécutez `scripts/setup.bash` depuis `bash` :
+Clonez le projet et exécutez `scripts/setup.sh` depuis un terminal :
 ```bash
 git clone https://github.com/Hexoplanete/Projet-Furet.git
 cd Projet-Furet
-scripts/setup.bash
+./scripts/setup.sh
 ```
 
 ## Lancement
+Exécutez l'une des deux commandes suivantes depuis l'environnement virtuel python :
+```bash
+furet
+python -m furet
+```
 
+</details>
+
+
+<details>
+  <summary>MacOS</summary>
+
+## Prérequis
+`git` et `python3.12` sont requis. Vous pouvez les installer de la manière suivante avec [homebrew](https://brew.sh/):
+```bash
+brew install git python@3.12
+```
+
+### Prérequis pour le traitement de pdf
+`imagemagick` et `ghostscript` et `tesseract` (language français) sont requis. Vous pouvez les installer de la manière avec [homebrew](https://brew.sh/):
+```bash
+brew install imagemagick ghostscript tesseract tesseract-lang
+```
+
+
+## Installation
+Clonez le projet et exécutez `scripts/setup.sh` depuis un terminal :
+```bash
+git clone https://github.com/Hexoplanete/Projet-Furet.git
+cd Projet-Furet
+./scripts/setup.sh
+```
+
+## Lancement
 Exécutez l'une des deux commandes suivantes depuis l'environnement virtuel python :
 ```bash
 furet

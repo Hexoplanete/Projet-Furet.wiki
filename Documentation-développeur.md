@@ -17,3 +17,4 @@ Vous trouverez dans les pages suivants le fonctionnement des différentes partie
 - [Module `processing`](Module-`processing`)
 - [Module `repository`](Module-`repository`)
 - [Module `settings`](Module-`settings`)
+- [Module `updater`](Module-`updater`)
