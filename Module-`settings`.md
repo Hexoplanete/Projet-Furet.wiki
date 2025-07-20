@@ -18,29 +18,29 @@ Tout paramètre doit être déclaré avant d’être utilisé.
 > Il est possible de récupérer les valeurs d'une configuration individuellement avec [`value(key)`](#récupération-dun-paramètre-valuekey)
 
 
-## Ajout d'une configuration (`setDefaultConfig(config)`)
+### Ajout d'une configuration (`setDefaultConfig(config)`)
 Permet d'enregistrer la configuration `config`.
 - `config`: un type python **annoté `@dataclass`**
 > `config` doit être une `dataclass` et tous ses champs doivent avoir une valeur par défaut
 
-## Récupération d'une configuration (`config]`)
+### Récupération d'une configuration (`config]`)
 Permet de récupérer la valeur de `config`.
 > Renvoie une instance de `config` avec les valeurs des paramètres
 
-## Modification d'une configuration (`settings.setConfig(config)`)
+### Modification d'une configuration (`settings.setConfig(config)`)
 Permet de changer la valeur de tout les champs de `config`.
 
-## Ajout d'un paramètre (`setDefaultValue(key, defaultValue [, type])`)
+### Ajout d'un paramètre (`setDefaultValue(key, defaultValue [, type])`)
 Permet d'enregistrer le paramètre `key`:
 - `key` : le nom du paramètre (e.g. `app.scale`)
 - `defaultValue` : la valeur initiale de paramètre (e.g. `1`)
 - `type` (optionnel) : le type du paramètre. Il est déterminé automatiquement à partir de `defaultValue` si non spécifié (e.g. `float`)
 
-## Récupération d'un paramètre (`value(key)`)
+### Récupération d'un paramètre (`value(key)`)
 Permet de récupérer la valeur de `key`.
 > Renvoie une valeur du même type que celui [sélectionné lors de l'initialisation](#ajout-dun-paramètre-setdefaultvaluekey-defaultvalue--type)
 
-## Modification d'un paramètre (`settings.setValue(key, value)`)
+### Modification d'un paramètre (`settings.setValue(key, value)`)
 Permet de changer la valeur de `key` à `value`.
 
 
